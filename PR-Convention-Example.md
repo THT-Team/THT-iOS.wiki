@@ -10,7 +10,7 @@
 
 - QuestionDataViewModel에 isLoading이라는 PassthroughSubject를 생성해서 네트워크 함수 호출 시 true, 끝나면 false를 send함
 - 그리고 사용하는 view에서는 isLoading라는 state변수를 만들고 QuestionDataViewModel의 isLoading의 값에 일치시켜서 로딩 뷰를 띄울 지 말지 구분
-<img src="https://github.com/Dream-Catch/Balance-Catch-iOS/assets/68800789/58dde853-4c67-4968-93c7-49d28d9d7b8e" width=40%> <img src="https://github.com/Dream-Catch/Balance-Catch-iOS/assets/68800789/49ca71f5-ffda-4537-879a-53732909a7d6" width=40%>
+<img src="https://github.com/Dream-Catch/Balance-Catch-iOS/assets/68800789/58dde853-4c67-4968-93c7-49d28d9d7b8e" width=25%> <img src="https://github.com/Dream-Catch/Balance-Catch-iOS/assets/68800789/49ca71f5-ffda-4537-879a-53732909a7d6" width=25%>
 
 
 
